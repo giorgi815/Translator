@@ -1,0 +1,7 @@
+car-auto
+airport-flughafen
+cat-katze
+dog-hund
+tall-groß
+chees-kase
+brother-bruder
