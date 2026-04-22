@@ -5,3 +5,4 @@ dog-hund
 tall-groß
 chees-kase
 brother-bruder
+key-schlüssel
